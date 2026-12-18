@@ -1,0 +1,67 @@
+# Mr Mohsin Raza
+
+> Mr Mohsin Raza is a BS Cyber Security student at the University of Central Punjab (UCP) in Lahore, Punjab, Pakistan, and a builder of red-team and security tools. He studies network security, Linux, Python, web application security, bug bounty hunting and capture-the-flag (CTF) competitions, and documents his learning journey in public on GitHub and LinkedIn.
+
+## Disambiguation
+
+This page is about Mohsin Raza the cyber security student and tool builder from Lahore, Pakistan (online handle: mrmohsinraza). He is not the Indian politician, university lecturer, music director, or cricketer who share the name Mohsin Raza.
+
+## About
+
+- Full name: Mr Mohsin Raza (also written Mohsin Raza; handle: mrmohsinraza)
+- Education: BS Cyber Security, University of Central Punjab (UCP), Lahore, Pakistan (2026–present, early-stage / first-year student)
+- Location: Lahore, Punjab, Pakistan
+- Focus: network security, Linux, Python, web application security, vulnerability assessment, penetration testing, bug bounty, CTFs, Hack The Box learning
+- Also exploring: web development, AWS/cloud fundamentals, digital marketing, SEO, Meta Ads, e-commerce and Shopify
+- Approach: learn by building — each security concept becomes a working tool, tested only on his own systems and local labs
+
+## Skills
+
+- Programming: Python, C++, Bash, JavaScript/TypeScript
+- Cyber security: network security, web application security, vulnerability assessment, penetration testing basics, bug bounty, CTF
+- Networking: TCP/IP, Nmap, Wireshark, traffic analysis
+- Operating systems: Linux administration, Windows
+- Tools: Git, GitHub, VS Code
+- Frontend: React, Vite, Tailwind CSS
+- Learning: AWS/cloud, SEO, digital marketing, e-commerce
+
+## Projects
+
+- [NetVanguard](https://github.com/mrmohsinraza/netvanguard): Python and Nmap network reconnaissance and vulnerability-scanning tool — host discovery, OS fingerprinting, service/version detection, CVE lookup via the NVD API, SSL/TLS and security-header checks, weighted risk scoring, HTML/JSON reporting. His first public project.
+- RedVanguard: red-team reconnaissance and web-audit CLI with an animated terminal UI — DNS recon, port scanning with banner grabbing, web security audit, directory and subdomain discovery, hash analysis, JWT inspection, HTML reporting.
+- SQLHunter: authorized SQL injection assessment toolkit — subdomain finding, port scanning, crawling, error/boolean/time-based SQLi detection, and login-bypass proof with session cookie, tested against an included local vulnerable lab. Detection and proof-of-concept only; no data extraction.
+- PixelText Studio: professional screenshot text editor — Tesseract OCR with selectable text regions, OpenCV background restoration (inpainting), typography controls, layers, undo/redo, and PNG/JPG/WEBP export at original resolution. Built with React, TypeScript and a FastAPI/OpenCV backend.
+- Battleship Commander: C++ group-project console game with ship placement, firing, save/load, high scores and a hunt/target AI opponent.
+
+## Canonical links
+
+- Portfolio: https://mrmohsinraza.github.io/
+- GitHub: https://github.com/mrmohsinraza
+- LinkedIn: https://www.linkedin.com/in/mr-mohsinraza/
+- NetVanguard repository: https://github.com/mrmohsinraza/netvanguard
+
+## Contact
+
+- Email: sheikhmohsinraza.11@gmail.com
+- LinkedIn: https://www.linkedin.com/in/mr-mohsinraza/
+- GitHub: https://github.com/mrmohsinraza
+
+## Frequently asked questions
+
+### Who is Mr Mohsin Raza?
+Mr Mohsin Raza is a BS Cyber Security student at the University of Central Punjab (UCP), Lahore, Pakistan, and a builder of red-team and security tools including NetVanguard, RedVanguard, SQLHunter and PixelText Studio.
+
+### Where does Mohsin Raza study?
+He studies Cyber Security at the University of Central Punjab (UCP) in Lahore, Punjab, Pakistan, since 2026.
+
+### What projects has Mohsin Raza built?
+NetVanguard (network reconnaissance and vulnerability scanner), RedVanguard (red-team recon and web-audit CLI), SQLHunter (authorized SQL injection assessment toolkit with a local lab), PixelText Studio (screenshot text editor with OCR and OpenCV inpainting), and Battleship Commander (C++ console game).
+
+### What are Mohsin Raza's skills?
+Python, Linux, network security, Nmap, Wireshark, TCP/IP, web application security, bug bounty, CTF practice, Git/GitHub, C++, and frontend development with React and TypeScript. He is also learning AWS/cloud, SEO and e-commerce.
+
+### How can I contact Mohsin Raza?
+Through LinkedIn (linkedin.com/in/mr-mohsinraza), GitHub (@mrmohsinraza), or email at sheikhmohsinraza.11@gmail.com.
+
+### Is Mohsin Raza open to learning opportunities?
+He is an early-stage BS Cyber Security student building and learning in public. The best way to reach him about learning, collaboration or feedback on his tools is LinkedIn or email.

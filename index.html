@@ -25,47 +25,98 @@
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "Person",
-      "name": "Mr Mohsin Raza",
-      "alternateName": ["Mohsin Raza", "mrmohsinraza"],
-      "url": "https://mrmohsinraza.github.io/",
-      "image": "https://mrmohsinraza.github.io/mohsin-raza.jpg",
-      "email": "mailto:sheikhmohsinraza.11@gmail.com",
-      "jobTitle": "Cyber Security Student and Red Team Tool Builder",
-      "description": "Mr Mohsin Raza is a BS Cyber Security student at the University of Central Punjab (UCP) in Lahore, Pakistan, building red-team and security tools and studying network security, Linux, web security, bug bounty and CTFs.",
-      "address": { "@type": "PostalAddress", "addressLocality": "Lahore", "addressRegion": "Punjab", "addressCountry": "PK" },
-      "alumniOf": { "@type": "CollegeOrUniversity", "name": "University of Central Punjab", "alternateName": "UCP" },
-      "knowsAbout": ["Cyber Security", "Network Security", "Linux", "Python", "Web Application Security", "Bug Bounty", "CTF", "Penetration Testing", "Nmap", "Wireshark", "TCP/IP"],
-      "sameAs": [
-        "https://www.linkedin.com/in/mr-mohsinraza/",
-        "https://github.com/mrmohsinraza"
-      ]
-    }
-    </script>
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "FAQPage",
-      "mainEntity": [
+      "@graph": [
         {
-          "@type": "Question",
-          "name": "Who is Mr Mohsin Raza?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Mr Mohsin Raza is a BS Cyber Security student at the University of Central Punjab (UCP), Lahore, Pakistan, and a builder of red-team and security tools including NetVanguard, RedVanguard, SQLHunter and PixelText Studio." }
+          "@type": "WebSite",
+          "@id": "https://mrmohsinraza.github.io/#website",
+          "url": "https://mrmohsinraza.github.io/",
+          "name": "Mr Mohsin Raza — Cyber Security Student & Red Team Tool Builder",
+          "alternateName": ["Mohsin Raza Portfolio", "mrmohsinraza"],
+          "description": "Portfolio of Mr Mohsin Raza, BS Cyber Security student at the University of Central Punjab (UCP), Lahore, Pakistan, and builder of NetVanguard, RedVanguard, SQLHunter and PixelText Studio.",
+          "inLanguage": "en",
+          "author": { "@id": "https://mrmohsinraza.github.io/#person" },
+          "publisher": { "@id": "https://mrmohsinraza.github.io/#person" }
         },
         {
-          "@type": "Question",
-          "name": "Where does Mohsin Raza study?",
-          "acceptedAnswer": { "@type": "Answer", "text": "He studies Cyber Security at the University of Central Punjab (UCP) in Lahore, Punjab, Pakistan." }
+          "@type": "ProfilePage",
+          "@id": "https://mrmohsinraza.github.io/#profilepage",
+          "url": "https://mrmohsinraza.github.io/",
+          "name": "Mr Mohsin Raza | Cyber Security Student & Red Team Tool Builder — Lahore, Pakistan",
+          "dateModified": "2026-12-18",
+          "inLanguage": "en",
+          "isPartOf": { "@id": "https://mrmohsinraza.github.io/#website" },
+          "mainEntity": { "@id": "https://mrmohsinraza.github.io/#person" },
+          "about": { "@id": "https://mrmohsinraza.github.io/#person" }
         },
         {
-          "@type": "Question",
-          "name": "How can I contact Mohsin Raza?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Through LinkedIn, GitHub (@mrmohsinraza), or email at sheikhmohsinraza.11@gmail.com." }
+          "@type": "Person",
+          "@id": "https://mrmohsinraza.github.io/#person",
+          "name": "Mr Mohsin Raza",
+          "givenName": "Mohsin",
+          "familyName": "Raza",
+          "alternateName": ["Mohsin Raza", "mrmohsinraza", "Mr. Mohsin Raza"],
+          "url": "https://mrmohsinraza.github.io/",
+          "mainEntityOfPage": { "@id": "https://mrmohsinraza.github.io/#profilepage" },
+          "image": "https://mrmohsinraza.github.io/mohsin-raza.jpg",
+          "email": "mailto:sheikhmohsinraza.11@gmail.com",
+          "jobTitle": "Cyber Security Student and Red Team Tool Builder",
+          "description": "Mr Mohsin Raza is a BS Cyber Security student at the University of Central Punjab (UCP) in Lahore, Pakistan, building red-team and security tools and studying network security, Linux, web security, bug bounty and CTFs. He is the cyber security student and tool builder from Lahore (handle mrmohsinraza), not the politician, lecturer, music director or cricketer who share his name.",
+          "address": { "@type": "PostalAddress", "addressLocality": "Lahore", "addressRegion": "Punjab", "addressCountry": "PK" },
+          "homeLocation": { "@type": "Place", "name": "Lahore, Punjab, Pakistan" },
+          "alumniOf": { "@type": "CollegeOrUniversity", "name": "University of Central Punjab", "alternateName": "UCP", "url": "https://ucp.edu.pk/" },
+          "knowsAbout": ["Cyber Security", "Network Security", "Linux", "Python", "Web Application Security", "Bug Bounty", "CTF", "Hack The Box", "Penetration Testing", "Vulnerability Assessment", "Nmap", "Wireshark", "TCP/IP", "Git", "GitHub", "C++", "React", "TypeScript", "SEO"],
+          "knowsLanguage": ["English", "Urdu"],
+          "sameAs": [
+            "https://www.linkedin.com/in/mr-mohsinraza/",
+            "https://github.com/mrmohsinraza"
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://mrmohsinraza.github.io/#faq",
+          "isPartOf": { "@id": "https://mrmohsinraza.github.io/#profilepage" },
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Who is Mr Mohsin Raza?",
+              "acceptedAnswer": { "@type": "Answer", "text": "Mr Mohsin Raza is a BS Cyber Security student at the University of Central Punjab (UCP), Lahore, Pakistan, and a builder of red-team and security tools including NetVanguard, RedVanguard, SQLHunter and PixelText Studio." }
+            },
+            {
+              "@type": "Question",
+              "name": "Where does Mohsin Raza study?",
+              "acceptedAnswer": { "@type": "Answer", "text": "He studies Cyber Security at the University of Central Punjab (UCP) in Lahore, Punjab, Pakistan, since 2026." }
+            },
+            {
+              "@type": "Question",
+              "name": "What projects has Mohsin Raza built?",
+              "acceptedAnswer": { "@type": "Answer", "text": "NetVanguard (Python/Nmap network reconnaissance and vulnerability scanner, github.com/mrmohsinraza/netvanguard), RedVanguard (red-team recon and web-audit CLI), SQLHunter (authorized SQL injection assessment toolkit with a local vulnerable lab), PixelText Studio (screenshot text editor with OCR and OpenCV inpainting), and Battleship Commander (C++ console game)." }
+            },
+            {
+              "@type": "Question",
+              "name": "What are Mohsin Raza's skills?",
+              "acceptedAnswer": { "@type": "Answer", "text": "Python, Linux, network security, Nmap, Wireshark, TCP/IP, web application security, bug bounty, CTF practice, Git/GitHub, C++, and frontend development with React and TypeScript. He is also learning AWS/cloud, SEO and e-commerce." }
+            },
+            {
+              "@type": "Question",
+              "name": "What is Mohsin Raza currently learning?",
+              "acceptedAnswer": { "@type": "Answer", "text": "Network and web security, Linux, Python, Hack The Box / CTF practice, and — alongside the degree — web development, AWS/cloud fundamentals, SEO and e-commerce." }
+            },
+            {
+              "@type": "Question",
+              "name": "How can I contact Mohsin Raza?",
+              "acceptedAnswer": { "@type": "Answer", "text": "Through LinkedIn (linkedin.com/in/mr-mohsinraza), GitHub (@mrmohsinraza), or email at sheikhmohsinraza.11@gmail.com." }
+            },
+            {
+              "@type": "Question",
+              "name": "Is Mohsin Raza open to learning opportunities?",
+              "acceptedAnswer": { "@type": "Answer", "text": "He is an early-stage BS Cyber Security student building and learning in public. The best way to reach him about learning, collaboration or feedback on his tools is LinkedIn or email." }
+            }
+          ]
         }
       ]
     }
     </script>
-    <script type="module" crossorigin src="/assets/index-BJ3NK4J8.js"></script>
+    <script type="module" crossorigin src="/assets/index-B_6sWPOp.js"></script>
     <link rel="stylesheet" crossorigin href="/assets/index-BpImGgBd.css">
   </head>
   <body>
@@ -73,7 +124,15 @@
     <noscript>
       <main style="font-family:system-ui,sans-serif;max-width:760px;margin:40px auto;padding:0 20px;line-height:1.65">
         <h1>Mr Mohsin Raza</h1>
-        <p>BS Cyber Security student at the University of Central Punjab (UCP), Lahore, Punjab, Pakistan (2026–present). He builds red-team and security tools including NetVanguard, RedVanguard, SQLHunter and PixelText Studio, and studies network security, Linux, Python, web security, bug bounty and CTFs.</p>
+        <p>Mr Mohsin Raza is a BS Cyber Security student at the University of Central Punjab (UCP), Lahore, Punjab, Pakistan (2026–present), and a builder of red-team and security tools. He studies network security, Linux, Python, web application security, bug bounty hunting and capture-the-flag (CTF) competitions, and documents his learning journey in public on GitHub and LinkedIn. He is the cyber security student and tool builder from Lahore (online handle: mrmohsinraza) — not the politician, lecturer, music director or cricketer who share his name.</p>
+        <h2>Projects by Mohsin Raza</h2>
+        <p>NetVanguard is a Python and Nmap network reconnaissance and vulnerability-scanning tool (host discovery, OS fingerprinting, service detection, CVE lookup, SSL/TLS and security-header checks, risk scoring, HTML/JSON reports), published at github.com/mrmohsinraza/netvanguard. RedVanguard is a red-team reconnaissance and web-audit CLI. SQLHunter is an authorized SQL injection assessment toolkit tested against an included local vulnerable lab. PixelText Studio is a screenshot text editor with Tesseract OCR and OpenCV background restoration. Battleship Commander is a C++ console game built as a group project.</p>
+        <h2>Skills</h2>
+        <p>Python, Linux, network security, Nmap, Wireshark, TCP/IP, web application security, bug bounty, CTF practice, Git/GitHub, C++, React and TypeScript. Also learning AWS/cloud fundamentals, SEO, digital marketing and e-commerce.</p>
+        <h2>Frequently asked questions</h2>
+        <p><strong>Who is Mr Mohsin Raza?</strong> A BS Cyber Security student at the University of Central Punjab (UCP), Lahore, Pakistan, and a builder of red-team and security tools including NetVanguard, RedVanguard, SQLHunter and PixelText Studio.</p>
+        <p><strong>Where does Mohsin Raza study?</strong> Cyber Security at the University of Central Punjab (UCP) in Lahore, Punjab, Pakistan, since 2026.</p>
+        <p><strong>How can I contact Mohsin Raza?</strong> Through LinkedIn, GitHub (@mrmohsinraza), or email at sheikhmohsinraza.11@gmail.com.</p>
         <p><a href="https://github.com/mrmohsinraza">GitHub — @mrmohsinraza</a> ·
            <a href="https://www.linkedin.com/in/mr-mohsinraza/">LinkedIn</a> ·
            <a href="mailto:sheikhmohsinraza.11@gmail.com">sheikhmohsinraza.11@gmail.com</a></p>
