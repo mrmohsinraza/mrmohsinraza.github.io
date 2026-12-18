@@ -59,7 +59,7 @@
       "@id": "https://mrmohsinraza.github.io/projects/#list",
       "name": "Projects by Mr Mohsin Raza",
       "itemListElement": [
-        { "@type": "ListItem", "position": 1, "item": { "@type": "SoftwareApplication", "name": "NetVanguard", "applicationCategory": "SecurityApplication", "operatingSystem": "Windows, Linux", "url": "https://github.com/mrmohsinraza/netvanguard", "author": { "@id": "https://mrmohsinraza.github.io/#person" }, "description": "Python and Nmap network reconnaissance and vulnerability-scanning tool with host discovery, OS fingerprinting, CVE lookup, SSL/TLS checks, risk scoring and HTML/JSON reporting." } }
+        { "@type": "ListItem", "position": 1, "item": { "@type": "SoftwareApplication", "name": "NetVanguard", "applicationCategory": "SecurityApplication", "operatingSystem": "Windows, Linux", "url": "https://github.com/mrmohsinraza/netvanguard", "image": "https://mrmohsinraza.github.io/netvanguard-output.png", "author": { "@id": "https://mrmohsinraza.github.io/#person" }, "description": "Python and Nmap network reconnaissance and vulnerability-scanning tool with host discovery, OS fingerprinting, CVE lookup, SSL/TLS checks, risk scoring and HTML/JSON reporting." } }
       ]
     },
     {
@@ -87,7 +87,7 @@ h2{font-size:23px;margin:0 0 6px;color:var(--mint)}
 p,li{color:#c7d5e0}.mono{font-family:ui-monospace,Consolas,monospace;color:var(--green);font-size:13px;letter-spacing:.08em;text-transform:uppercase}
 article{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:24px;margin:22px 0}
 .tags{font-family:ui-monospace,Consolas,monospace;font-size:12px;color:var(--muted)}
-a{color:var(--green)}footer{border-top:1px solid var(--line);margin-top:48px;padding-top:22px;color:var(--muted);font-size:14px}
+a{color:var(--green)}figure{margin:20px 0}figure img{width:100%;height:auto;border-radius:14px;border:1px solid var(--line);display:block}figcaption{font-family:ui-monospace,Consolas,monospace;font-size:12px;color:var(--muted);margin-top:8px}footer{border-top:1px solid var(--line);margin-top:48px;padding-top:22px;color:var(--muted);font-size:14px}
 </style>
 </head>
 <body>
@@ -100,6 +100,7 @@ a{color:var(--green)}footer{border-top:1px solid var(--line);margin-top:48px;pad
 <article>
 <h2>NetVanguard</h2>
 <p class="tags">Python · Nmap · Network Security · CVE / NVD API</p>
+<figure><img src="/netvanguard-output.png" alt="NetVanguard output — network reconnaissance and vulnerability scan by Mr Mohsin Raza" width="1310" height="531" loading="lazy" /><figcaption>NetVanguard output — network reconnaissance and vulnerability scan by Mr Mohsin Raza</figcaption></figure>
 <p><strong>Problem:</strong> understanding what is exposed on a network — live hosts, open services, known vulnerabilities — usually means stitching together many separate tools and reading raw output.</p>
 <p><strong>Approach:</strong> a Python network reconnaissance and vulnerability-scanning tool built on Nmap: host discovery, OS fingerprinting, service/version detection, CVE lookup via the NVD API, SSL/TLS and security-header checks, weighted risk scoring, and HTML/JSON reporting.</p>
 <p><strong>Link:</strong> <a href="https://github.com/mrmohsinraza/netvanguard">github.com/mrmohsinraza/netvanguard</a> · Author: <a href="/about/">Mr Mohsin Raza</a></p>
