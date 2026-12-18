@@ -36,5 +36,11 @@
       <image:caption>Mr Mohsin Raza, builder of NetVanguard, Lahore, Pakistan.</image:caption>
       <image:geo_location>Lahore, Punjab, Pakistan</image:geo_location>
     </image:image>
+    <image:image>
+      <image:loc>https://mrmohsinraza.github.io/netvanguard-output.png</image:loc>
+      <image:title>NetVanguard output — network reconnaissance and vulnerability scan by Mr Mohsin Raza</image:title>
+      <image:caption>NetVanguard output screenshot: network reconnaissance and vulnerability scan results from the Python/Nmap tool built by Mr Mohsin Raza, BS Cyber Security student at UCP, Lahore.</image:caption>
+      <image:geo_location>Lahore, Punjab, Pakistan</image:geo_location>
+    </image:image>
   </url>
 </urlset>

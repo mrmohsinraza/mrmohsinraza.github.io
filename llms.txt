@@ -39,6 +39,7 @@ This page is about Mohsin Raza the cyber security student and tool builder from 
 - GitHub: https://github.com/mrmohsinraza
 - LinkedIn: https://www.linkedin.com/in/mr-mohsinraza/
 - NetVanguard repository: https://github.com/mrmohsinraza/netvanguard
+- NetVanguard screenshot: https://mrmohsinraza.github.io/netvanguard-output.png (NetVanguard output — network reconnaissance and vulnerability scan by Mr Mohsin Raza)
 
 ## Contact
 
