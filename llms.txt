@@ -36,6 +36,9 @@ This page is about Mohsin Raza the cyber security student and tool builder from 
 ## Canonical links
 
 - Portfolio: https://mrmohsinraza.github.io/
+- About: https://mrmohsinraza.github.io/about/
+- Projects: https://mrmohsinraza.github.io/projects/
+- Photo: https://mrmohsinraza.github.io/mr-mohsin-raza-cyber-security-ucp-lahore.jpg (Mr Mohsin Raza, BS Cyber Security student at University of Central Punjab, Lahore)
 - GitHub: https://github.com/mrmohsinraza
 - LinkedIn: https://www.linkedin.com/in/mr-mohsinraza/
 - NetVanguard repository: https://github.com/mrmohsinraza/netvanguard
