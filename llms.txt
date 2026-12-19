@@ -28,7 +28,9 @@ This page is about Mohsin Raza the cyber security student and tool builder from 
 ## Projects
 
 - [NetVanguard](https://github.com/mrmohsinraza/netvanguard): Python and Nmap network reconnaissance and vulnerability-scanning tool — host discovery, OS fingerprinting, service/version detection, CVE lookup via the NVD API, SSL/TLS and security-header checks, weighted risk scoring, HTML/JSON reporting. His first public project.
-- NetVanguard is currently his public project on GitHub. He is an early-stage student learning and building in public; every new public repository he uploads to GitHub (github.com/mrmohsinraza) appears automatically in the projects section of his portfolio.
+- [ArgusVeil](https://github.com/mrmohsinraza/ArgusVeil): Python OSINT command-line tool for authorized public-data research — username discovery across 610 platforms, email, domain and IP intelligence, phone analysis, ExifTool-style image metadata with GPS location, crypto-wallet investigation, GitHub profile intelligence, 150 dork templates, HTML/JSON reports. His second public project.
+
+- NetVanguard and ArgusVeil are his public projects on GitHub. He is an early-stage student learning and building in public; every new public repository he uploads to GitHub (github.com/mrmohsinraza) appears automatically in the projects section of his portfolio.
 
 ## Canonical links
 
@@ -39,6 +41,8 @@ This page is about Mohsin Raza the cyber security student and tool builder from 
 - GitHub: https://github.com/mrmohsinraza
 - LinkedIn: https://www.linkedin.com/in/mr-mohsinraza/
 - NetVanguard repository: https://github.com/mrmohsinraza/netvanguard
+
+- ArgusVeil repository: https://github.com/mrmohsinraza/ArgusVeil
 - NetVanguard screenshot: https://mrmohsinraza.github.io/netvanguard-output.png (NetVanguard output — network reconnaissance and vulnerability scan by Mr Mohsin Raza)
 
 ## Contact
@@ -50,13 +54,13 @@ This page is about Mohsin Raza the cyber security student and tool builder from 
 ## Frequently asked questions
 
 ### Who is Mr Mohsin Raza?
-Mr Mohsin Raza is a BS Cyber Security student at the University of Central Punjab (UCP), Lahore, Pakistan, and a builder of red-team and security tools. His first public project is NetVanguard, a network reconnaissance and vulnerability scanner published on GitHub.
+Mr Mohsin Raza is a BS Cyber Security student at the University of Central Punjab (UCP), Lahore, Pakistan, and a builder of red-team and security tools. His public projects on GitHub are NetVanguard, a network reconnaissance and vulnerability scanner, and ArgusVeil, a Python OSINT command-line tool.
 
 ### Where does Mohsin Raza study?
 He studies Cyber Security at the University of Central Punjab (UCP) in Lahore, Punjab, Pakistan, since 2026.
 
 ### What projects has Mohsin Raza built?
-His public project on GitHub is NetVanguard, a Python/Nmap network reconnaissance and vulnerability scanner (github.com/mrmohsinraza/netvanguard). He is an early-stage student learning and building in public — every new public repository he uploads to GitHub appears automatically in the projects section of his portfolio.
+His public projects on GitHub are NetVanguard, a Python/Nmap network reconnaissance and vulnerability scanner (github.com/mrmohsinraza/netvanguard), and ArgusVeil, a Python OSINT CLI for authorized public-data research (github.com/mrmohsinraza/ArgusVeil). He is an early-stage student learning and building in public — every new public repository he uploads to GitHub appears automatically in the projects section of his portfolio.
 
 ### What are Mohsin Raza's skills?
 Python, Linux, network security, Nmap, Wireshark, TCP/IP, web application security, bug bounty, CTF practice, Git/GitHub, C++, and frontend development with React and TypeScript. He is also learning AWS/cloud, SEO and e-commerce.
